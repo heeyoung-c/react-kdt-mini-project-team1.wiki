@@ -1,7 +1,7 @@
 # 👨‍👩‍👦‍👦 kdt-mini-project-team1
 
 ## 📑 팀 규칙
-- 컨벤션
+- [컨벤션](https://github.com/heeyoung-c/react-kdt-mini-project-team1/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 - 트러블 슈팅 템플릿
 - 업무 계획서
 
