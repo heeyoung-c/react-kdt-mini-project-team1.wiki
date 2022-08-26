@@ -11,7 +11,7 @@
   - test
 </details>
 
-## 📚 회의록록
+## 📚 회의록
 <details>
   <summary>📆 데일리</summary>
 
